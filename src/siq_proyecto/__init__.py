@@ -1,2 +1,5 @@
+from datetime import date
+
+
 def main() -> None:
-    print("Hello from siq-proyecto!")
+    print(f"Hola, Carles Pellicer. Hoy es {date.today().strftime('%d/%m/%Y')}.")
