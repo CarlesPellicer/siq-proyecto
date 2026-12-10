@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hola")
+    print("un cordial saludo")
